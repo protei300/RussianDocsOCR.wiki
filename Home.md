@@ -20,6 +20,16 @@
 | понять, что происходит с персональными данными | [[Персональные данные]] |
 | узнать, что планируется дальше | [[Планы]] |
 
+## Последние обновления
+
+| Версия | Главное |
+|---|---|
+| [4.3.0](https://github.com/protei300/RussianDocsOCR/releases/tag/v4.3.0) | серия/номер паспортов — кириллическим движком (фикс «3→8» из issue #12): exact 103/113 → 111/113; фикс двойного декодирования в детекторах (#13) |
+| [4.2.1](https://github.com/protei300/RussianDocsOCR/releases/tag/v4.2.1) | патч безопасности зависимостей (Dependabot: python-multipart, nanoid, pydantic-settings, pytest) |
+| [4.2.0](https://github.com/protei300/RussianDocsOCR/releases/tag/v4.2.0) | свидетельства о рождении во всех трёх портах + первый conformance-кейс BIRTHCERT |
+
+Полная история — [CHANGELOG.md](https://github.com/protei300/RussianDocsOCR/blob/main/CHANGELOG.md).
+
 ## Какой документ отвечает на какой вопрос
 
 | Вопрос | Документ в репозитории |
