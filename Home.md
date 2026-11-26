@@ -2,8 +2,9 @@
 
 Распознавание и валидация документов РФ (паспорт, водительское удостоверение, СНИЛС,
 загранпаспорт, свидетельство о рождении, свидетельство о регистрации ТС) по фотографии с телефона или скану — полностью
-локально, без внешних сервисов. Библиотека на Python + референс-сервис (FastAPI + Vue) +
-порты на Go, .NET и Kotlin/JVM с доказанным паритетом.
+локально, без внешних сервисов. Библиотека на Python + референс-сервис (FastAPI + Vue); порты на Go, .NET 8 и Kotlin/JVM
+с доказанным паритетом вынесены в отдельный репозиторий
+[RussianDocsOCR-ports](https://github.com/protei300/RussianDocsOCR-ports).
 
 > Вики — навигация и справка. Нормативные документы (лицензия, безопасность, процедуры)
 > живут в репозитории и версионируются вместе с кодом — здесь на них только ссылки.
@@ -42,6 +43,7 @@
 
 | Версия | Главное |
 |---|---|
+| [4.12.1](https://github.com/protei300/RussianDocsOCR/releases/tag/v4.12.1) | **Порты вынесены в отдельный репозиторий** [RussianDocsOCR-ports](https://github.com/protei300/RussianDocsOCR-ports) с сохранением истории коммитов и собственным CI; в `conformance/runner` добавлены `--ports-file` и `{ports_root}`. Веса не менялись (`models-v14`). |
 | [4.12.0](https://github.com/protei300/RussianDocsOCR/releases/tag/v4.12.0) | **7-классовый стек штампов регистрации** ([веса v14](https://github.com/protei300/RussianDocsOCR/releases/tag/models-v14): `StampFields` YOLO26s-OBB + `OCR/stamp_v4` + справочники `RegistrationRefs` и `ocr_postprocessing/`), **двухслойный Input Quality Gate** (по умолчанию мягкий режим `warn`), отдельный ритм обновлений портов. |
 | [4.11.0](https://github.com/protei300/RussianDocsOCR/releases/tag/v4.11.0) | Миграционные карты в Python, Go, .NET и Kotlin. [Веса v13](https://github.com/protei300/RussianDocsOCR/releases/tag/models-v13) добавляют классификатор с определением поворота и детектор 18 полей. Python-сервис читает пять полей штампов прописки. |
 | [4.10.0](https://github.com/protei300/RussianDocsOCR/releases/tag/v4.10.0) | **разбор в памяти без хранения** (`PROCESSING_MODE=memory`, #24): сервис и порты разбирают документ внутри запроса и ничего не сохраняют; README переписан простым русским; веса не менялись |
@@ -68,8 +70,8 @@
 |---|---|
 | Как установить и вызвать | [README.md](https://github.com/protei300/RussianDocsOCR/blob/main/README.md) |
 | Как устроен и разворачивается сервис | [service/README.md](https://github.com/protei300/RussianDocsOCR/blob/main/service/README.md) |
-| Что где лежит в портах и как их проверять | [ports/README.md](https://github.com/protei300/RussianDocsOCR/blob/main/ports/README.md) |
-| Численные конвенции, обязательные для любого порта | [ports/CONVENTIONS.md](https://github.com/protei300/RussianDocsOCR/blob/main/ports/CONVENTIONS.md) |
+| Что где лежит в портах и как их проверять | [RussianDocsOCR-ports / README.md](https://github.com/protei300/RussianDocsOCR-ports/blob/main/README.md) |
+| Численные конвенции, обязательные для любого порта | [RussianDocsOCR-ports / CONVENTIONS.md](https://github.com/protei300/RussianDocsOCR-ports/blob/main/CONVENTIONS.md) |
 | Как выпускается набор весов моделей | [docs/models-release.md](https://github.com/protei300/RussianDocsOCR/blob/main/docs/models-release.md) |
 | Как добавить новый тип документа | [docs/add-doc-type.md](https://github.com/protei300/RussianDocsOCR/blob/main/docs/add-doc-type.md) |
 | Официальные цифры точности и как измерить самому | [docs/accuracy.md](https://github.com/protei300/RussianDocsOCR/blob/main/docs/accuracy.md) |
