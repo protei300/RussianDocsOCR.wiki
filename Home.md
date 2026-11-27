@@ -43,6 +43,7 @@
 
 | Версия | Главное |
 |---|---|
+| [4.12.2](https://github.com/protei300/RussianDocsOCR/releases/tag/v4.12.2) | **Исправлены 4 скрытые ошибки** (`FileStore.query_documents` NULLS LAST при `desc` и три битых escape-символа в `ocr_postprocessing/rules.py`), удалены 5 мёртвых копий (1 144 строки) из `service/ml/registration/`, проведён аудит и ускорение тестового набора (в 2,7 раза быстрее, разделение слоёв, `ocr_postprocessing/tests` в CI). Веса не менялись (`models-v14`). |
 | [4.12.1](https://github.com/protei300/RussianDocsOCR/releases/tag/v4.12.1) | **Порты вынесены в отдельный репозиторий** [RussianDocsOCR-ports](https://github.com/protei300/RussianDocsOCR-ports) с сохранением истории коммитов и собственным CI; в `conformance/runner` добавлены `--ports-file` и `{ports_root}`. Веса не менялись (`models-v14`). |
 | [4.12.0](https://github.com/protei300/RussianDocsOCR/releases/tag/v4.12.0) | **7-классовый стек штампов регистрации** ([веса v14](https://github.com/protei300/RussianDocsOCR/releases/tag/models-v14): `StampFields` YOLO26s-OBB + `OCR/stamp_v4` + справочники `RegistrationRefs` и `ocr_postprocessing/`), **двухслойный Input Quality Gate** (по умолчанию мягкий режим `warn`), отдельный ритм обновлений портов. |
 | [4.11.0](https://github.com/protei300/RussianDocsOCR/releases/tag/v4.11.0) | Миграционные карты в Python, Go, .NET и Kotlin. [Веса v13](https://github.com/protei300/RussianDocsOCR/releases/tag/models-v13) добавляют классификатор с определением поворота и детектор 18 полей. Python-сервис читает пять полей штампов прописки. |
